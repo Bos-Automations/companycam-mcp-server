@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "companycam": {
+      "type": "http",
+      "url": "https://YOUR-DEPLOYMENT.vercel.app/mcp/YOUR-MCP-SHARED-SECRET"
+    }
+  }
+}
